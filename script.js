@@ -42,9 +42,7 @@ function openGame(url, title){
 
 function playGame(){
 
-  document
-  .getElementById("gameFrame")
-  .src = currentGame;
+  window.open(currentGame, "_blank");
 
 }
 
@@ -54,19 +52,10 @@ function closeGame(){
   .getElementById("popup")
   .classList.add("hidden");
 
-  document
-  .getElementById("gameFrame")
-  .src = "";
-
 }
 
 function fullscreenGame(){
 
-  let iframe =
-  document.getElementById("gameFrame");
-
-  if(iframe.requestFullscreen){
-    iframe.requestFullscreen();
-  }
+  window.open(currentGame, "_blank");
 
 }
