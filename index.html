@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Game Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>My Game Hub</h1>
+
+<input type="text" id="search" placeholder="Search games...">
+
+<div id="games">
+
+  <div class="game-card" data-name="2048">
+
+    <img src="https://play2048.co/meta/apple-touch-icon.png">
+
+    <h2>2048</h2>
+
+    <button onclick="openGame(
+'https://play2048.co/'
+,'2048')">
+      Open
+    </button>
+
+  </div>
+
+</div>
+
+<div id="popup" class="hidden">
+
+  <div class="menu">
+
+    <span id="close" onclick="closeGame()">
+      X
+    </span>
+
+    <h2 id="gameTitle"></h2>
+
+    <div class="buttons">
+
+      <button onclick="playGame()">
+        Play
+      </button>
+
+      <button onclick="fullscreenGame()">
+        Fullscreen
+      </button>
+
+    </div>
+
+    <div class="ad">
+      Your Ads Here
+    </div>
+
+    <iframe id="gameFrame"></iframe>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
